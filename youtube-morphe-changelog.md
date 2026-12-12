@@ -1,6 +1,6 @@
 ## YouTube Morphe
-* **Version:** v21.35.448 (p2.6.0-dev.10 b38)
-* **Release:** [#38](https://github.com/rafaelcsilva27/YouTube-Morphe-Updates/releases/tag/38)
+* **Version:** v21.35.448 (p2.6.0-dev.11 b39)
+* **Release:** [#39](https://github.com/rafaelcsilva27/YouTube-Morphe-Updates/releases/tag/39)
 
 ### Release Notes:
 YouTube-Morphe: 21.35.448  
@@ -9,5 +9,5 @@ Install instructions: [NonRoot](https://github.com/rafaelcsilva27/YouTube-Morphe
   
 CLI: MorpheApp/morphe-desktop/morphe-desktop-2.7.0-all.jar  
   
-Patches: MorpheApp/morphe-patches/patches-2.6.0-dev.10.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.10)  
+Patches: MorpheApp/morphe-patches/patches-2.6.0-dev.11.mpp  
+[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.6.0-dev.11)  
